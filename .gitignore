@@ -1,0 +1,16 @@
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.cache/
+out/
+# compiled by setup.sh on each machine
+skills/vlada-hand-art/bin/
+# footage, voices, sounds and renders stay on your computer
+*.mov
+*.mp4
+*.m4a
+*.mp3
+*.wav
+*.aiff

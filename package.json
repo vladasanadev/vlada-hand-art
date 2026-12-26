@@ -1,0 +1,38 @@
+{
+  "name": "vlada-hand-art",
+  "version": "0.1.0",
+  "description": "Agent skill: turn a spoken idea into a kid-style crayon stop-motion video, one drawing per sentence, with you (or a doodle presenter) in front of it and plain yellow subtitles. Bring your own drawings too. Renders locally.",
+  "bin": {
+    "vlada-hand-art": "bin/install.js"
+  },
+  "files": [
+    "bin/install.js",
+    "skills/vlada-hand-art/",
+    "!skills/vlada-hand-art/bin/",
+    "!skills/vlada-hand-art/.venv/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "claude-skill",
+    "stop-motion",
+    "crayon",
+    "doodle",
+    "hand-drawn",
+    "explainer",
+    "shorts",
+    "reels",
+    "tiktok",
+    "video"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vladasanadev/vlada-hand-art.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

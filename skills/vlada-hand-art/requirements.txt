@@ -1,0 +1,5 @@
+numpy
+pillow
+skia-python
+imageio-ffmpeg
+faster-whisper
