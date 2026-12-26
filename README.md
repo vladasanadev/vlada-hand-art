@@ -111,7 +111,7 @@ Then write `myvideo/scenes.py` ([drawing functions](skills/vlada-hand-art/refere
 
 ## Needs
 
-- Python 3.10+. Node 18+ only for the `npx` installers.
+- Python 3.10+. Node only for the installers: 22.20+ for `npx skills`, 18+ for the bundled one.
 - macOS with the Xcode command line tools to cut you out of your video, and for the free voice. The drawings, subtitles and
   sound are plain Python, but I have only run them on a Mac.
 - Your own music and sound effects. None are included.
