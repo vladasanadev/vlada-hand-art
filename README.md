@@ -6,9 +6,9 @@
 An agent skill for Claude Code (and any agent that reads `SKILL.md`). One drawing per sentence, you in front of it,
 plain yellow subtitles. Renders on your laptop, free.
 
-<img src="assets/hook.gif" width="230" alt="a doodle presenter in a pink room, a drawing of the ocean on the wall, the cloud gets crossed out">&nbsp;
-<img src="assets/bounce.gif" width="230" alt="a small light with legs bounces through a glass fiber, then round its bends">&nbsp;
-<img src="assets/ocean.gif" width="230" alt="on dark blue paper a pink ship lays a cable past a whale">
+<img src="assets/hook.gif" width="31%" alt="a doodle presenter in a pink room, a drawing of the ocean on the wall, the cloud gets crossed out">&nbsp;
+<img src="assets/bounce.gif" width="31%" alt="a small light with legs bounces through a glass fiber, then round its bends">&nbsp;
+<img src="assets/ocean.gif" width="31%" alt="on dark blue paper a pink ship lays a cable past a whale">
 
 `npx skills add vladasanadev/vlada-hand-art`
 
